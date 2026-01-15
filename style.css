@@ -1,0 +1,85 @@
+@font-face {
+  font-family: 'Gordita';
+  src: url('fonts/Gordita-Regular.woff2') format('woff2');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Gordita';
+  src: url('fonts/Gordita-Bold.woff2') format('woff2');
+  font-weight: 700;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* 👈 prevents scroll */
+  font-family: 'Gordita', sans-serif;
+}
+
+/* PAGE WRAPPER */
+.page {
+  height: 100vh;
+  background-color: #5a0000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+}
+
+.logo {
+  width: 70px;
+  margin-bottom: 28px;
+}
+
+.hero h1 {
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 6px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 16px;
+  font-weight: 300;
+  color: #ffffff;
+  opacity: 0.9;
+}
+
+/* COMING SOON */
+.coming-section {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.coming-soon {
+  font-size: 40px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  color: #f2b705;
+  text-transform: uppercase;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 36px;
+    letter-spacing: 4px;
+  }
+
+  .coming-soon {
+    font-size: 16px;
+    letter-spacing: 3px;
+  }
+}
